@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitwizard-pro"
+version = "1.0.1"
+description = "Universal Git Auto Commit & Push Tool - Smart diff-based commits, one-command setup, GitHub auth - Powered By Programmer Fahim"
+authors = [
+    { name = "Programmer Fahim" }
+]
+readme = "README.md"
+requires-python = ">=3.7"
+license = "MIT"
+keywords = [
+    "git", "github", "auto-commit", "commit", "push",
+    "automation", "cli", "vscode", "devtools",
+    "gitwizard-pro", "gitwizard", "programmer-fahim"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Documentation = "https://gitwizard.fahim.website"
+Homepage = "https://gitwizard.fahim.website"
+Repository = "https://github.com/devfahimbd"
+
+[project.scripts]
+gitwizard = "gitwizard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gitwizard*"]
